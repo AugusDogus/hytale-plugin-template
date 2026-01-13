@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+buildSrc/build/
+buildSrc/.kotlin/
+
+# Hytale server files (downloaded via OAuth)
+.hytale/
+
+# Server runtime
+run/
+
+# Generated libs (keep libs/.gitkeep)
+libs/*
+!libs/.gitkeep
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

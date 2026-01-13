@@ -1,0 +1,7 @@
+{
+  "Group": "Example",
+  "Name": "TemplatePlugin",
+  "Version": "1.0.0",
+  "Main": "com.example.templateplugin.TemplatePlugin",
+  "ServerVersion": "*"
+}
